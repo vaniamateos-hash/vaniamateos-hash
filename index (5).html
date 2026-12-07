@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ODS 13: Acción por el clima | Agenda 2030</title>
+  <meta name="description" content="Qué es el Objetivo de Desarrollo Sostenible 13 de la Agenda 2030, por qué cambia el clima y qué podemos hacer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --verde-oscuro:#0e3b2b;--verde:#2fbf5b;--verde-medio:#1c8c45;--lima:#c6f432;
+  --sol:#ffcc1a;--coral:#ff5a4e;--cielo:#1fa8ff;
+  --papel:#f4f2ec;--blanco:#fffdf8;--tinta:#111a15;--suave:#4a554f;
+  box-sizing:border-box;color-scheme:light;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:1.08rem;line-height:1.7;color:var(--tinta);background:var(--papel)}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.05;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,6.5vw,4.4rem);font-weight:800}
+h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800}
+h3{font-size:1.4rem;font-weight:700}
+p{max-width:62ch;margin:0 0 1em}
+a{color:var(--verde-medio)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.resalta{background:linear-gradient(transparent 58%,var(--lima) 58%);padding:0 .1em}
+.etiqueta{display:inline-block;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;background:var(--tinta);color:var(--lima);padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem}
+
+.salto{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem}
+.salto:focus{left:0;z-index:20}
+
+/* Encabezado */
+.encabezado{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem 1.25rem;background:var(--verde-oscuro);color:#fff}
+.marca{display:flex;align-items:center;gap:.5rem;font-family:"Bricolage Grotesque",sans-serif;font-size:1.4rem;font-weight:800;color:#fff;text-decoration:none}
+.marca span{background:var(--lima);color:var(--verde-oscuro);border-radius:8px;padding:0 .4rem}
+.menu{display:flex;gap:1.4rem;align-items:center}
+.menu a{color:#fff;text-decoration:none;font-weight:500;padding:.3rem 0;border-bottom:3px solid transparent}
+.menu a:hover{border-bottom-color:var(--lima)}
+.menu a.cta{background:var(--lima);color:var(--verde-oscuro);padding:.35rem .9rem;border-radius:999px;border:0;font-weight:700}
+.menu-boton{display:none;background:transparent;color:#fff;border:2px solid #fff;border-radius:8px;padding:.4rem .9rem;font:inherit;cursor:pointer}
+
+/* Portada */
+.principal{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;max-width:72rem;margin:0 auto;padding:3.5rem 1.25rem 2.5rem}
+.principal p.intro{font-size:1.25rem;color:var(--suave)}
+.collage{width:100%;height:auto;display:block}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.franja-box{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.franja{display:block;width:100%;height:64px;object-fit:cover;border-radius:10px}
+.franja-nota{font-size:.9rem;color:var(--suave);margin-top:.4rem}
+
+.boton{display:inline-block;background:var(--coral);color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;border:0;border-radius:999px;padding:.85rem 1.6rem;cursor:pointer;box-shadow:4px 4px 0 var(--tinta);transition:transform .15s,box-shadow .15s}
+.boton:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta)}
+.boton-claro{background:var(--lima);color:var(--verde-oscuro)}
+.boton-azul{background:var(--cielo)}
+
+/* Secciones */
+.bloque{padding:4.5rem 1.25rem;max-width:72rem;margin:0 auto}
+.dos{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+.rueda{width:100%;max-width:340px;height:auto;margin:0 auto;display:block;color:var(--tinta);font-family:"Bricolage Grotesque",sans-serif}
+.cifra{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.cifra div{background:var(--blanco);border:2px solid var(--tinta);border-radius:14px;padding:.8rem 1.1rem;box-shadow:4px 4px 0 var(--verde)}
+.cifra strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:2rem;line-height:1;color:var(--verde-medio)}
+
+.oscuro{max-width:none;background:var(--verde-oscuro);color:#f1f5ef}
+.oscuro>*{max-width:72rem;margin-left:auto;margin-right:auto}
+.oscuro h2{color:var(--lima)}
+.causas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;list-style:none;padding:0;margin:0}
+.causas li{background:#16503b;border-radius:18px;padding:1.4rem}
+.causas strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;color:#fff;margin:.4rem 0}
+.icono{width:96px;height:96px}
+
+.acciones{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2rem}
+.acciones article{background:var(--blanco);border:2px solid var(--tinta);border-radius:18px;padding:1.4rem;box-shadow:6px 6px 0 var(--c,var(--verde))}
+.acciones article:nth-child(1){--c:var(--sol)}
+.acciones article:nth-child(2){--c:var(--cielo)}
+.acciones article:nth-child(3){--c:var(--coral)}
+.acciones .num{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--c);color:var(--tinta);font-family:"Bricolage Grotesque",sans-serif;font-weight:800;margin-bottom:.6rem}
+.guardar{margin-top:.4rem;background:transparent;border:2px solid var(--tinta);color:var(--tinta);border-radius:999px;padding:.4rem .9rem;font:inherit;font-weight:700;cursor:pointer}
+.guardar[aria-pressed="true"]{background:var(--tinta);color:var(--lima)}
+.dato{font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;font-weight:700;min-height:1.6em;color:var(--verde-medio)}
+
+/* Participa */
+.participa-zona{max-width:none;background:var(--lima)}
+.participa-zona>*{max-width:72rem;margin-left:auto;margin-right:auto}
+.participa-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.5rem;align-items:start}
+.participa{display:grid;gap:1rem;background:var(--blanco);border:2px solid var(--tinta);border-radius:20px;padding:1.6rem;box-shadow:8px 8px 0 var(--tinta)}
+.participa label{display:grid;gap:.3rem;font-weight:700}
+.participa input,.participa select,.participa textarea{font:inherit;font-weight:400;padding:.75rem .9rem;border:2px solid var(--tinta);border-radius:12px;background:#fff;color:var(--tinta)}
+.participa input:focus,.participa select:focus,.participa textarea:focus{outline:3px solid var(--cielo);outline-offset:1px}
+.nota{font-size:.95rem}
+.gracias{display:none;background:var(--blanco);border:2px solid var(--tinta);border-radius:20px;padding:1.6rem;box-shadow:8px 8px 0 var(--coral)}
+.gracias.visible{display:block}
+
+.pie{background:var(--tinta);color:#dfe8e3;padding:2.5rem 1.25rem;font-size:.95rem}
+.pie>div{max-width:72rem;margin:0 auto}
+.pie p{margin:.3rem 0}
+.pie strong{color:var(--lima)}
+
+@media (max-width:820px){
+  .menu-boton{display:block}
+  .menu{display:none;flex-direction:column;align-items:flex-start;width:100%;gap:.4rem;padding-top:.5rem}
+  .menu.abierto{display:flex}
+  .principal,.dos,.participa-grid{grid-template-columns:1fr}
+  .principal{padding-top:2rem}
+  .acciones,.causas{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.boton{transition:none}}
+  </style>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <a class="marca" href="#inicio">Clima <span>2030</span></a>
+    <button class="menu-boton" id="menuBoton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#que-es">Qué es el ODS 13</a>
+      <a href="#causas">Causas</a>
+      <a href="#acciones">Qué puedo hacer</a>
+      <a class="cta" href="#participa">Participa</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="principal" id="inicio">
+      <div>
+        <span class="etiqueta">Agenda 2030 · ODS 13</span>
+        <h1>El planeta se calienta. <span class="resalta">Todavía podemos frenarlo.</span></h1>
+        <p class="intro">El Objetivo 13 de la Agenda 2030 pide acciones urgentes contra el cambio climático y sus efectos.</p>
+        <div class="botones">
+          <a class="boton" href="#acciones">Ver qué puedo hacer</a>
+          <a class="boton boton-claro" href="#participa">Quiero participar</a>
+        </div>
+      </div>
+      <svg class="collage" viewBox="0 0 600 400" role="img" aria-label="Collage: torres de energía y chimeneas rodeadas de árboles, flores y aves, con formas verdes de fondo"><defs><linearGradient id="gt" x1="0" x2="1"><stop offset="0" stop-color="#6d6d6a"/><stop offset=".45" stop-color="#d9d9d4"/><stop offset="1" stop-color="#5a5a57"/></linearGradient><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="r"/><feColorMatrix in="r" type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><path d="M40 120 L110 180 L110 120 L180 180 V360 H40Z" fill="#2fbf5b"/><rect x="70" y="160" width="120" height="200" fill="#1c8c45"/><path d="M250 90 L330 170 V360 H250Z" fill="#7ee081"/><path d="M400 110 L480 190 V360 H400Z" fill="#2fbf5b"/><circle cx="500" cy="150" r="70" fill="#1c8c45"/><circle cx="560" cy="90" r="22" fill="#c6f432"/><path d="M30 110 c30 -20 60 -10 40 10 s-30 30 0 20 s50 -40 30 -10" fill="none" stroke="#111" stroke-width="2"/><g filter="url(#g1)"><g><path d="M150,360 C173.4,247.5 176.0,172.5 160.4,110 L269.6,110 C254.0,172.5 256.6,247.5 280,360 Z" fill="url(#gt)"/><line x1="165.6" y1="114" x2="155.2" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="175.5" y1="114" x2="167.2" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="185.4" y1="114" x2="179.1" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="195.2" y1="114" x2="191.1" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="205.1" y1="114" x2="203.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="215.0" y1="114" x2="215.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="224.9" y1="114" x2="227.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="234.8" y1="114" x2="238.9" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="244.6" y1="114" x2="250.9" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="254.5" y1="114" x2="262.8" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="264.4" y1="114" x2="274.8" y2="360" stroke="#000" stroke-opacity=".12"/><ellipse cx="215.0" cy="110" rx="54.6" ry="5" fill="#555"/></g><g><path d="M360,360 C379.8,283.5 382.0,232.5 368.8,190 L461.2,190 C448.0,232.5 450.2,283.5 470,360 Z" fill="url(#gt)"/><line x1="373.2" y1="194" x2="364.4" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="381.6" y1="194" x2="374.5" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="389.9" y1="194" x2="384.6" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="398.3" y1="194" x2="394.8" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="406.6" y1="194" x2="404.9" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="415.0" y1="194" x2="415.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="423.4" y1="194" x2="425.1" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="431.7" y1="194" x2="435.2" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="440.1" y1="194" x2="445.4" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="448.4" y1="194" x2="455.5" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="456.8" y1="194" x2="465.6" y2="360" stroke="#000" stroke-opacity=".12"/><ellipse cx="415.0" cy="190" rx="46.199999999999996" ry="5" fill="#555"/></g><g><path d="M80,360 C98.0,310.5 100.0,277.5 88.0,250 L172.0,250 C160.0,277.5 162.0,310.5 180,360 Z" fill="url(#gt)"/><line x1="92.0" y1="254" x2="84.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="99.6" y1="254" x2="93.2" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="107.2" y1="254" x2="102.4" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="114.8" y1="254" x2="111.6" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="122.4" y1="254" x2="120.8" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="130.0" y1="254" x2="130.0" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="137.6" y1="254" x2="139.2" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="145.2" y1="254" x2="148.4" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="152.8" y1="254" x2="157.6" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="160.4" y1="254" x2="166.8" y2="360" stroke="#000" stroke-opacity=".12"/><line x1="168.0" y1="254" x2="176.0" y2="360" stroke="#000" stroke-opacity=".12"/><ellipse cx="130.0" cy="250" rx="42.0" ry="5" fill="#555"/></g><g><rect x="470" y="130" width="18" height="230" fill="#e9e9e6"/><rect x="470" y="130.0" width="18" height="12.8" fill="#222"/><rect x="470" y="181.1" width="18" height="12.8" fill="#222"/><rect x="470" y="232.2" width="18" height="12.8" fill="#222"/><rect x="470" y="283.3" width="18" height="12.8" fill="#222"/><rect x="470" y="334.4" width="18" height="12.8" fill="#222"/><rect x="468" y="124" width="22" height="8" fill="#333"/></g><g><rect x="505" y="100" width="20" height="260" fill="#e9e9e6"/><rect x="505" y="100.0" width="20" height="14.4" fill="#222"/><rect x="505" y="157.8" width="20" height="14.4" fill="#222"/><rect x="505" y="215.6" width="20" height="14.4" fill="#222"/><rect x="505" y="273.3" width="20" height="14.4" fill="#222"/><rect x="505" y="331.1" width="20" height="14.4" fill="#222"/><rect x="503" y="94" width="24" height="8" fill="#333"/></g><g><rect x="327" y="170.4" width="6" height="47.599999999999994" fill="#3a3a3a"/><circle cx="313.0" cy="156.8" r="23.799999999999997" fill="#5b5b58"/><circle cx="347.0" cy="156.8" r="23.799999999999997" fill="#5b5b58"/><circle cx="330" cy="139.8" r="27.200000000000003" fill="#5b5b58"/><circle cx="323.2" cy="167.0" r="20.4" fill="#5b5b58"/><circle cx="340.2" cy="167.0" r="20.4" fill="#5b5b58"/><circle cx="330" cy="153.4" r="25.5" fill="#5b5b58"/></g><g><rect x="557" y="298.0" width="6" height="42.0" fill="#3a3a3a"/><circle cx="545.0" cy="286.0" r="21.0" fill="#7a7a76"/><circle cx="575.0" cy="286.0" r="21.0" fill="#7a7a76"/><circle cx="560" cy="271.0" r="24.0" fill="#7a7a76"/><circle cx="554.0" cy="295.0" r="18.0" fill="#7a7a76"/><circle cx="569.0" cy="295.0" r="18.0" fill="#7a7a76"/><circle cx="560" cy="283.0" r="22.5" fill="#7a7a76"/></g><g><rect x="237" y="289.2" width="6" height="44.8" fill="#3a3a3a"/><circle cx="224.0" cy="276.4" r="22.4" fill="#4c4c49"/><circle cx="256.0" cy="276.4" r="22.4" fill="#4c4c49"/><circle cx="240" cy="260.4" r="25.6" fill="#4c4c49"/><circle cx="233.6" cy="286.0" r="19.2" fill="#4c4c49"/><circle cx="249.6" cy="286.0" r="19.2" fill="#4c4c49"/><circle cx="240" cy="273.2" r="24.0" fill="#4c4c49"/></g><rect x="270" y="320" width="230" height="40" fill="#bdbdb8"/><path d="M380 320 a40 40 0 0 1 80 0z" fill="#ececea"/><g><line x1="60" y1="330" x2="60" y2="390" stroke="#222" stroke-width="2"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(0 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(30 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(60 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(90 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(120 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(150 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(180 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(210 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(240 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(270 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(300 60 330)"/><ellipse cx="60" cy="316.36" rx="4.4" ry="9.9" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(330 60 330)"/><circle cx="60" cy="330" r="7.04" fill="#555"/></g><g><line x1="320" y1="300" x2="320" y2="370" stroke="#222" stroke-width="2"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(0 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(30 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(60 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(90 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(120 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(150 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(180 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(210 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(240 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(270 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(300 320 300)"/><ellipse cx="320" cy="281.4" rx="6.0" ry="13.5" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(330 320 300)"/><circle cx="320" cy="300" r="9.6" fill="#555"/></g><g><line x1="540" y1="340" x2="540" y2="380" stroke="#222" stroke-width="2"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(0 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(30 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(60 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(90 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(120 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(150 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(180 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(210 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(240 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(270 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(300 540 340)"/><ellipse cx="540" cy="330.08" rx="3.2" ry="7.2" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(330 540 340)"/><circle cx="540" cy="340" r="5.12" fill="#555"/></g><g><line x1="130" y1="360" x2="130" y2="390" stroke="#222" stroke-width="2"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(0 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(30 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(60 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(90 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(120 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(150 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(180 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(210 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(240 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(270 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(300 130 360)"/><ellipse cx="130" cy="351.32" rx="2.8000000000000003" ry="6.3" fill="#fafafa" stroke="#999" stroke-width=".6" transform="rotate(330 130 360)"/><circle cx="130" cy="360" r="4.48" fill="#555"/></g><g fill="#111"><circle cx="430" cy="318" r="7"/><path d="M422 326 h16 l4 36 h-24z"/><rect x="424" y="360" width="4" height="22"/><rect x="433" y="360" width="4" height="22"/></g></g><path d="M360,40 q7.199999999999999,-9.6 16.8,-2.4 q7.199999999999999,-7.199999999999999 16.8,-4.8 q-9.6,2.4 -16.8,12.0 z" fill="#222"/><path d="M395,60 q5.4,-7.2 12.6,-1.8 q5.4,-5.4 12.6,-3.6 q-7.2,1.8 -12.6,9.0 z" fill="#222"/><path d="M330,70 q4.199999999999999,-5.6 9.799999999999999,-1.4 q4.199999999999999,-4.199999999999999 9.799999999999999,-2.8 q-5.6,1.4 -9.799999999999999,7.0 z" fill="#222"/><line x1="20" y1="382" x2="590" y2="382" stroke="#111" stroke-width="2"/></svg>
+    </section>
+
+    <div class="franja-box">
+      <img class="franja" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSIgeG1sbnM6YzJwYT0iaHR0cDovL2MycGEub3JnL21hbmlmZXN0Ij48cmVjdCB4PSIwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzA4MzA2YiIvPjxyZWN0IHg9IjI1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzA4MzA2YiIvPjxyZWN0IHg9IjUwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzA4MzA2YiIvPjxyZWN0IHg9Ijc1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzA4NTE5YyIvPjxyZWN0IHg9IjEwMC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwODUxOWMiLz48cmVjdCB4PSIxMjUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjMDgzMDZiIi8+PHJlY3QgeD0iMTUwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzA4MzA2YiIvPjxyZWN0IHg9IjE3NS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0MjkyYzYiLz48cmVjdCB4PSIyMDAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjMDg1MTljIi8+PHJlY3QgeD0iMjI1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzIxNzFiNSIvPjxyZWN0IHg9IjI1MC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YmFlZDYiLz48cmVjdCB4PSIyNzUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjNDI5MmM2Ii8+PHJlY3QgeD0iMzAwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzZiYWVkNiIvPjxyZWN0IHg9IjMyNS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YmFlZDYiLz48cmVjdCB4PSIzNTAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjNmJhZWQ2Ii8+PHJlY3QgeD0iMzc1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzQyOTJjNiIvPjxyZWN0IHg9IjQwMC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5ZWNhZTEiLz48cmVjdCB4PSI0MjUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjYzZkYmVmIi8+PHJlY3QgeD0iNDUwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzllY2FlMSIvPjxyZWN0IHg9IjQ3NS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNjNmRiZWYiLz48cmVjdCB4PSI1MDAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjYzZkYmVmIi8+PHJlY3QgeD0iNTI1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzllY2FlMSIvPjxyZWN0IHg9IjU1MC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNkZWViZjciLz48cmVjdCB4PSI1NzUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZGVlYmY3Ii8+PHJlY3QgeD0iNjAwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2RlZWJmNyIvPjxyZWN0IHg9IjYyNS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNjNmRiZWYiLz48cmVjdCB4PSI2NTAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZmNiYmExIi8+PHJlY3QgeD0iNjc1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2ZlZTBkMiIvPjxyZWN0IHg9IjcwMC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmY2JiYTEiLz48cmVjdCB4PSI3MjUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZmM5MjcyIi8+PHJlY3QgeD0iNzUwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2ZjOTI3MiIvPjxyZWN0IHg9Ijc3NS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmYzkyNzIiLz48cmVjdCB4PSI4MDAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZmNiYmExIi8+PHJlY3QgeD0iODI1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2ZiNmE0YSIvPjxyZWN0IHg9Ijg1MC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmYzkyNzIiLz48cmVjdCB4PSI4NzUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZWYzYjJjIi8+PHJlY3QgeD0iOTAwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2VmM2IyYyIvPjxyZWN0IHg9IjkyNS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmYzkyNzIiLz48cmVjdCB4PSI5NTAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjZmI2YTRhIi8+PHJlY3QgeD0iOTc1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2ZiNmE0YSIvPjxyZWN0IHg9IjEwMDAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjY2IxODFkIi8+PHJlY3QgeD0iMTAyNS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNlZjNiMmMiLz48cmVjdCB4PSIxMDUwLjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2NiMTgxZCIvPjxyZWN0IHg9IjEwNzUuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjY2IxODFkIi8+PHJlY3QgeD0iMTEwMC4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNhNTBmMTUiLz48cmVjdCB4PSIxMTI1LjAiIHk9IjAiIHdpZHRoPSIyNS41IiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2E1MGYxNSIvPjxyZWN0IHg9IjExNTAuMCIgeT0iMCIgd2lkdGg9IjI1LjUiIGhlaWdodD0iNDAwIiBmaWxsPSIjYTUwZjE1Ii8+PHJlY3QgeD0iMTE3NS4wIiB5PSIwIiB3aWR0aD0iMjUuNSIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2NzAwMGQiLz48bWV0YWRhdGE+PGMycGE6bWFuaWZlc3Q+QUFBV2dtcDFiV0lBQUFBZWFuVnRaR015Y0dFQUVRQVFnQUFBcWdBNG0zRURZekp3WVFBQUFCWmNhblZ0WWdBQUFFZHFkVzFrWXpKdFlRQVJBQkNBQUFDcUFEaWJjUU4xY200Nll6SndZVG80TlRSalptVmlOQzA1TkRBeUxUUXpaR1l0T1daaU15MW1NekExTWprMVl6bGtaV1lBQUFBRGwycDFiV0lBQUFBcGFuVnRaR015WVhNQUVRQVFnQUFBcWdBNG0zRURZekp3WVM1aGMzTmxjblJwYjI1ekFBQUFBTHhxZFcxaUFBQUFSR3AxYldSalltOXlBQkVBRUlBQUFLb0FPSnR4RTJNeWNHRXVhVzVuY21Wa2FXVnVkQzUyTXdBQUFBQVlZekp6YUtWZHpaVkIvWHN3N0xOQlRGdjFiRTBBQUFCd1kySnZjcU5wWkdNNlptOXliV0YwYldsdFlXZGxMM04yWnl0NGJXeHFhVzV6ZEdGdVkyVkpSSGdzZUcxd09tbHBaRG80TWpaak16TXdaQzFoWkRNMExUUmpNemt0WVdFMU1pMDVOMkZoWVRabVlUZzRaVGxzY21Wc1lYUnBiMjV6YUdsd2FIQmhjbVZ1ZEU5bUFBQUI0bXAxYldJQUFBQkJhblZ0WkdOaWIzSUFFUUFRZ0FBQXFnQTRtM0VUWXpKd1lTNWhZM1JwYjI1ekxuWXlBQUFBQUJoak1uTm9NTW1CektVUm8raGhHc1czNk5UOFZnQUFBWmxqWW05eW9tZGhZM1JwYjI1emdxSm1ZV04wYVc5dWEyTXljR0V1YjNCbGJtVmthbkJoY21GdFpYUmxjbk9oYTJsdVozSmxaR2xsYm5SemdhSmpkWEpzZUMxelpXeG1JMnAxYldKbVBXTXljR0V1WVhOelpYSjBhVzl1Y3k5ak1uQmhMbWx1WjNKbFpHbGxiblF1ZGpOa2FHRnphRmdnd2dBeFdFcnlaMEYyNkE3T3JhVUhCYVJNQmlYMmZWa3RvdkZ2TGRRZ1RKS2tabUZqZEdsdmJuZ2RZMjl0TG1GdWRHaHliM0JwWXk1amJHRjFaR1V1Y0hKdmRtbGtaV1JxY0dGeVlXMWxkR1Z5YzZGNEgyTnZiUzVoYm5Sb2NtOXdhV011YjNKcFoybHVMV052Ym1acFpHVnVZMlZuZFc1cmJtOTNibXRrWlhOamNtbHdkR2x2Ym5obVEyeGhkV1JsSUhCeWIzWnBaR1ZrSUhSb2FYTWdabWxzWlNCaGRDQjBhR1VnY21WeGRXVnpkQ0J2WmlCaElIVnpaWElnWVc1a0lHMWhlU0JvWVhabElHTnlaV0YwWldRZ2IzSWdiVzlrYVdacFpXUWdkR2hsSUdacGJHVWdZMjl1ZEdWdWRITXViWE52Wm5SM1lYSmxRV2RsYm5TaFpHNWhiV1ZtUTJ4aGRXUmxjbUZzYkVGamRHbHZibk5KYm1Oc2RXUmxaUFVBQUFESWFuVnRZZ0FBQUVCcWRXMWtZMkp2Y2dBUkFCQ0FBQUNxQURpYmNSTmpNbkJoTG1oaGMyZ3VaR0YwWVFBQUFBQVlZekp6YUZNcEJMNmtkd3d3YjhmTHVtRWoxR1FBQUFDQVkySnZjcVZqWVd4blpuTm9ZVEkxTm1Od1lXUk1BQUFBQUFBQUFBQUFBQUFBWkdoaGMyaFlJS3FnT1I2czZIVUlSb04wbVFLU2MvQjN3S09weXhQOW5Ud3pkc0MvMngwRFpHNWhiV1Z1YW5WdFltWWdiV0Z1YVdabGMzUnFaWGhqYkhWemFXOXVjNEdpWlhOMFlYSjBHUXljWm14bGJtZDBhQmtlQkFBQUFqNXFkVzFpQUFBQUoycDFiV1JqTW1Oc0FCRUFFSUFBQUtvQU9KdHhBMk15Y0dFdVkyeGhhVzB1ZGpJQUFBQUNEMk5pYjNLbFkyRnNaMlp6YUdFeU5UWnBjMmxuYm1GMGRYSmxlRTF6Wld4bUkycDFiV0ptUFM5ak1uQmhMM1Z5Ympwak1uQmhPamcxTkdObVpXSTBMVGswTURJdE5ETmtaaTA1Wm1JekxXWXpNRFV5T1RWak9XUmxaaTlqTW5CaExuTnBaMjVoZEhWeVpXcHBibk4wWVc1alpVbEVlQ3g0YlhBNmFXbGtPamd6T0dVMllUazFMVGMyWXpVdE5EVTFZaTFpTkRJeUxUa3dZMkkxWkRNek5XSmhabkpqY21WaGRHVmtYMkZ6YzJWeWRHbHZibk9Eb21OMWNteDRMWE5sYkdZamFuVnRZbVk5WXpKd1lTNWhjM05sY25ScGIyNXpMMk15Y0dFdWFXNW5jbVZrYVdWdWRDNTJNMlJvWVhOb1dDRENBREZZU3ZKblFYYm9EczZ0cFFjRnBFd0dKZlo5V1MyaThXOHQxQ0JNa3FKamRYSnNlQ3B6Wld4bUkycDFiV0ptUFdNeWNHRXVZWE56WlhKMGFXOXVjeTlqTW5CaExtRmpkR2x2Ym5NdWRqSmthR0Z6YUZnZ3lGdXRTZDhTR215dHk0YnFDZTMrOTViMEJvbnlJZGN0V2N2VlhZRUJtT3FpWTNWeWJIZ3BjMlZzWmlOcWRXMWlaajFqTW5CaExtRnpjMlZ5ZEdsdmJuTXZZekp3WVM1b1lYTm9MbVJoZEdGa2FHRnphRmdnaG1uTk14Q2lSb0pNUEV4R0Q1NXk2Q0tIQmpBVXVGalNrUDc5R1pzdCtXRjBZMnhoYVcxZloyVnVaWEpoZEc5eVgybHVabStqWkc1aGJXVnZRVzUwYUhKdmNHbGpJRVpwYkdWelozWmxjbk5wYjI1bE1TNHdMakJyYzNCbFkxWmxjbk5wYjI1bE1pNDBMakFBQUJBNGFuVnRZZ0FBQUNocWRXMWtZekpqY3dBUkFCQ0FBQUNxQURpYmNRTmpNbkJoTG5OcFoyNWhkSFZ5WlFBQUFCQUlZMkp2Y3RLRVdRSVNvZ0VtR0NGWkFnb3dnZ0lHTUlJQmphQURBZ0VDQWhSQTVhQUs3c0k1MEw2NGcvb0dRZ1U5WjFVVEFEQUtCZ2dxaGtqT1BRUURBekJKTVJjd0ZRWURWUVFLRXc1QmJuUm9jbTl3YVdNc0lGQkNRekV1TUN3R0ExVUVBeE1sUVc1MGFISnZjR2xqSUVOdmJuUmxiblFnUTNKbFpHVnVkR2xoYkhNZ1VtOXZkQ0JEUVRBZUZ3MHlOakE0TURjeE9EUXpOVFphRncweU9EQTRNRFl4T1RRek5UWmFNRVF4RnpBVkJnTlZCQW9URGtGdWRHaHliM0JwWXl3Z1VFSkRNU2t3SndZRFZRUURFeUJCYm5Sb2NtOXdhV01nUTJ4aGRXUmxJRU52Ym5SbGJuUWdVMmxuYm1sdVp6QlpNQk1HQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJKaDZDbXZMVUJnRkZOVTB2VUtsT1Z0RTZkamQxN0w1U3V3WDBMZW1GaXNCTTNka2QvM2N5anhGQTNRbzVTNDZmWDAvaWhZMFZaN21mYjlLRjcwM3Q1T2pXREJXTUE0R0ExVWREd0VCL3dRRUF3SUhnREFWQmdOVkhTVUVEakFNQmdvckJnRUVBWVBvWGdJQk1Bd0dBMVVkRXdFQi93UUNNQUF3SHdZRFZSMGpCQmd3Rm9BVXpsSGlCSUZPWkZzaitPUEV6NW8rbk1IWFhNSXdDZ1lJS29aSXpqMEVBd01EWndBd1pBSXdNWE1kRko0QmV0TExWWTdPUnVFOW5vcWJiQVpPWm4vYUFyWHlUd0ZBWmZLclB6eEYydlBvSk5mMStVQ2RnMVhHQWpCd1gxemQ5V0dxWWtxbUw1U0ZxdzFReVNqcjF6SmZwSk05KzFyZER3U1BMTU9QT2pLdWlYam9VL3BVVWVHOVJ3bWhZM0JoWkZrTm5nQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBUFpZUUs0Q2ZsQ2k1ZXkvL2lNbjYrRGhuVDVZN3A0UEJWcUhrTmdraUlyWlMzVXgyN01qVzl0SytvekVIL2l1L0ZINEZKSENINU5pN2drWGRxYnFDSTJrR3d3PTwvYzJwYTptYW5pZmVzdD48L21ldGFkYXRhPjwvc3ZnPg==" alt="Franjas de color de azul a rojo que representan el aumento de la temperatura global con los años">
+      <p class="franja-nota">Cada franja es un año: del azul (más frío) al rojo (más caliente).</p>
+    </div>
+
+    <section class="bloque" id="que-es">
+      <div class="dos">
+        <div>
+          <span class="etiqueta">Qué es</span>
+          <h2>Qué es el ODS 13</h2>
+          <p>En 2015, los países de la ONU aprobaron la Agenda 2030, con 17 Objetivos de Desarrollo Sostenible. El objetivo 13 se llama <strong>Acción por el clima</strong>.</p>
+          <p>Busca reducir las emisiones que calientan la atmósfera, ayudar a las comunidades a adaptarse a sequías, inundaciones y olas de calor, y educar a las personas sobre el tema.</p>
+          <p>Está ligado al Acuerdo de París, que propone limitar el calentamiento global a 1.5 °C respecto a la época preindustrial.</p>
+          <div class="cifra">
+            <div><strong>17</strong>objetivos</div>
+            <div><strong>2030</strong>año meta</div>
+            <div><strong>1.5 °C</strong>límite de París</div>
+          </div>
+        </div>
+        <svg class="rueda" viewBox="0 0 320 320" role="img" aria-label="Rueda de los 17 Objetivos de Desarrollo Sostenible con el número 13 destacado"><path d="M162.1,10.0 A150,150 0 0 1 212.2,19.4 L190.6,77.5 A88,88 0 0 0 161.2,72.0Z" fill="#E5243B" opacity=".9"/><text x="181.9" y="49.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">1</text><path d="M216.1,20.9 A150,150 0 0 1 259.5,47.7 L218.4,94.1 A88,88 0 0 0 192.9,78.4Z" fill="#DDA63A" opacity=".9"/><text x="222.6" y="64.8" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">2</text><path d="M262.6,50.6 A150,150 0 0 1 293.3,91.3 L238.2,119.7 A88,88 0 0 0 220.2,95.8Z" fill="#4C9F38" opacity=".9"/><text x="255.0" y="94.3" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">3</text><path d="M295.2,95.0 A150,150 0 0 1 309.2,144.1 L247.5,150.7 A88,88 0 0 0 239.3,121.9Z" fill="#C5192D" opacity=".9"/><text x="274.5" y="133.4" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">4</text><path d="M309.5,148.2 A150,150 0 0 1 304.8,199.0 L245.0,182.9 A88,88 0 0 0 247.7,153.1Z" fill="#FF3A21" opacity=".9"/><text x="278.5" y="177.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">5</text><path d="M303.7,203.1 A150,150 0 0 1 281.0,248.7 L231.0,212.0 A88,88 0 0 0 244.3,185.3Z" fill="#26BDE2" opacity=".9"/><text x="266.5" y="219.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">6</text><path d="M278.4,252.1 A150,150 0 0 1 240.7,286.4 L207.4,234.2 A88,88 0 0 0 229.5,214.0Z" fill="#FCC30B" opacity=".9"/><text x="240.2" y="253.9" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">7</text><path d="M237.2,288.6 A150,150 0 0 1 189.6,307.0 L177.4,246.3 A88,88 0 0 0 205.3,235.5Z" fill="#A21942" opacity=".9"/><text x="203.0" y="277.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">8</text><path d="M185.5,307.8 A150,150 0 0 1 134.5,307.8 L145.0,246.7 A88,88 0 0 0 175.0,246.7Z" fill="#FD6925" opacity=".9"/><text x="160.0" y="285.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">9</text><path d="M130.4,307.0 A150,150 0 0 1 82.8,288.6 L114.7,235.5 A88,88 0 0 0 142.6,246.3Z" fill="#DD1367" opacity=".9"/><text x="117.0" y="277.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">10</text><path d="M79.3,286.4 A150,150 0 0 1 41.6,252.1 L90.5,214.0 A88,88 0 0 0 112.6,234.2Z" fill="#FD9D24" opacity=".9"/><text x="79.8" y="253.9" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">11</text><path d="M39.0,248.7 A150,150 0 0 1 16.3,203.1 L75.7,185.3 A88,88 0 0 0 89.0,212.0Z" fill="#BF8B2E" opacity=".9"/><text x="53.5" y="219.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">12</text><path d="M1.2,200.3 A150,150 0 0 1 -3.5,149.5 L58.3,154.4 A88,88 0 0 0 61.1,184.2Z" fill="#3F7E44" stroke="#111" stroke-width="3"/><text x="27.6" y="178.3" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">13</text><path d="M10.8,144.1 A150,150 0 0 1 24.8,95.0 L80.7,121.9 A88,88 0 0 0 72.5,150.7Z" fill="#0A97D9" opacity=".9"/><text x="45.5" y="133.4" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">14</text><path d="M26.7,91.3 A150,150 0 0 1 57.4,50.6 L99.8,95.8 A88,88 0 0 0 81.8,119.7Z" fill="#56C02B" opacity=".9"/><text x="65.0" y="94.3" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">15</text><path d="M60.5,47.7 A150,150 0 0 1 103.9,20.9 L127.1,78.4 A88,88 0 0 0 101.6,94.1Z" fill="#00689D" opacity=".9"/><text x="97.4" y="64.8" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">16</text><path d="M107.8,19.4 A150,150 0 0 1 157.9,10.0 L158.8,72.0 A88,88 0 0 0 129.4,77.5Z" fill="#19486A" opacity=".9"/><text x="138.1" y="49.0" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">17</text><text x="160" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">17 objetivos</text><text x="160" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#2fbf5b">ODS 13</text><text x="160" y="196" text-anchor="middle" font-size="12" fill="currentColor">Acción por el clima</text></svg>
+      </div>
+    </section>
+
+    <section class="bloque oscuro" id="causas">
+      <div>
+      <span class="etiqueta">Causas</span>
+      <h2>Por qué cambia el clima</h2>
+      <ul class="causas">
+        <li><svg class="icono" viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="r"/><feColorMatrix in="r" type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><circle cx="60" cy="60" r="48" fill="#2fbf5b"/><g filter="url(#g2)"><g><rect x="42" y="40" width="16" height="60" fill="#e9e9e6"/><rect x="42" y="40.0" width="16" height="3.3" fill="#222"/><rect x="42" y="53.3" width="16" height="3.3" fill="#222"/><rect x="42" y="66.7" width="16" height="3.3" fill="#222"/><rect x="42" y="80.0" width="16" height="3.3" fill="#222"/><rect x="42" y="93.3" width="16" height="3.3" fill="#222"/><rect x="40" y="34" width="20" height="8" fill="#333"/></g><g><rect x="64" y="55" width="14" height="45" fill="#e9e9e6"/><rect x="64" y="55.0" width="14" height="2.5" fill="#222"/><rect x="64" y="65.0" width="14" height="2.5" fill="#222"/><rect x="64" y="75.0" width="14" height="2.5" fill="#222"/><rect x="64" y="85.0" width="14" height="2.5" fill="#222"/><rect x="64" y="95.0" width="14" height="2.5" fill="#222"/><rect x="62" y="49" width="18" height="8" fill="#333"/></g><g fill="#9a9a96"><circle cx="50" cy="28" r="10"/><circle cx="64" cy="20" r="8"/><circle cx="78" cy="26" r="9"/></g></g></svg><strong>Quemar combustibles fósiles</strong>Petróleo, gas y carbón producen la mayor parte del dióxido de carbono que se acumula en el aire.</li>
+        <li><svg class="icono" viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="g3"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="r"/><feColorMatrix in="r" type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><circle cx="60" cy="60" r="48" fill="#2fbf5b"/><g filter="url(#g3)"><rect x="38" y="70" width="44" height="22" rx="4" fill="#6b6b67"/><ellipse cx="60" cy="70" rx="22" ry="7" fill="#d8d8d3" stroke="#555"/><ellipse cx="60" cy="70" rx="12" ry="3.5" fill="none" stroke="#888"/><g><rect x="85" y="47.2" width="6" height="16.799999999999997" fill="#3a3a3a"/><circle cx="82.0" cy="42.4" r="8.399999999999999" fill="#4c4c49"/><circle cx="94.0" cy="42.4" r="8.399999999999999" fill="#4c4c49"/><circle cx="88" cy="36.4" r="9.600000000000001" fill="#4c4c49"/><circle cx="85.6" cy="46.0" r="7.199999999999999" fill="#4c4c49"/><circle cx="91.6" cy="46.0" r="7.199999999999999" fill="#4c4c49"/><circle cx="88" cy="41.2" r="9.0" fill="#4c4c49"/></g></g></svg><strong>Deforestación</strong>Los bosques absorben CO₂; al talarlos o quemarlos, esa capacidad se pierde.</li>
+        <li><svg class="icono" viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="g4"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="r"/><feColorMatrix in="r" type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><circle cx="60" cy="60" r="48" fill="#2fbf5b"/><g filter="url(#g4)"><path d="M30 90 h60 l-6 -40 h-48z" fill="#5f5f5b"/><rect x="34" y="46" width="52" height="6" fill="#333"/><g fill="#bdbdb8"><circle cx="52" cy="34" r="8"/><circle cx="66" cy="28" r="10"/><circle cx="80" cy="36" r="7"/></g></g></svg><strong>Agricultura y residuos</strong>El ganado y los basureros liberan metano, un gas que retiene mucho calor.</li>
+      </ul>
+      </div>
+    </section>
+
+    <section class="bloque" id="acciones">
+      <span class="etiqueta">Acciones</span>
+      <h2>Qué puedo hacer</h2>
+      <div class="acciones">
+        <article>
+          <span class="num">1</span>
+          <h3>En casa</h3>
+          <p>Apaga luces y aparatos que no uses, separa la basura y evita desperdiciar comida.</p>
+          <button class="guardar" type="button" aria-pressed="false">☆ Guardar como mi acción</button>
+        </article>
+        <article>
+          <span class="num">2</span>
+          <h3>En la escuela</h3>
+          <p>Propón reciclar, ahorrar papel y plantar árboles. Comparte lo que aprendas con tus compañeros.</p>
+          <button class="guardar" type="button" aria-pressed="false">☆ Guardar como mi acción</button>
+        </article>
+        <article>
+          <span class="num">3</span>
+          <h3>En la calle</h3>
+          <p>Camina, usa bicicleta o transporte público cuando puedas, y comparte el auto en trayectos largos.</p>
+          <button class="guardar" type="button" aria-pressed="false">☆ Guardar como mi acción</button>
+        </article>
+      </div>
+      <p><button class="boton boton-azul" id="datoBoton" type="button">Mostrar un dato</button></p>
+      <p id="datoTexto" class="dato" aria-live="polite"></p>
+    </section>
+
+    <section class="bloque participa-zona" id="participa">
+      <div class="participa-grid">
+        <div>
+          <span class="etiqueta">Participa</span>
+          <h2>Haz tu compromiso por el clima</h2>
+          <p>Regístrate y elige una acción que te comprometes a cumplir. También puedes dejarnos una pregunta.</p>
+          <p class="nota"><strong>Función en desarrollo:</strong> por ahora es una vista previa; todavía no se guarda ni se envía ningún dato.</p>
+        </div>
+        <div>
+          <form id="formCompromiso" class="participa" novalidate>
+            <label>Tu nombre
+              <input id="nombre" name="nombre" autocomplete="name" placeholder="Cómo te llamas" required>
+            </label>
+            <label>Correo electrónico
+              <input id="correo" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+            </label>
+            <label>Mi compromiso
+              <select id="compromiso" name="compromiso">
+                <option>Apagar luces y aparatos que no uso</option>
+                <option>Separar la basura en casa</option>
+                <option>No desperdiciar comida</option>
+                <option>Caminar, usar bici o transporte público</option>
+                <option>Plantar un árbol con mi escuela</option>
+              </select>
+            </label>
+            <label>¿Tienes una pregunta? (opcional)
+              <textarea id="pregunta" name="pregunta" rows="3" placeholder="Escribe tu duda sobre el clima o el ODS 13"></textarea>
+            </label>
+            <button class="boton" type="submit">Enviar mi compromiso</button>
+          </form>
+          <div class="gracias" id="gracias" role="status" tabindex="-1">
+            <h3 id="graciasTitulo"></h3>
+            <p id="graciasTexto"></p>
+            <button class="boton boton-claro" id="otraVez" type="button">Registrar otro compromiso</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div>
+      <p><strong>Clima 2030</strong> · Proyecto escolar de Programación B5B · Tema: Agenda 2030, ODS 13</p>
+      <p>Autora: Vania Fernanda Mateos Cabrera · Grupo: quinto A</p>
+      <p>Información basada en el sitio de la ONU sobre los ODS. Código escrito por mí; apoyo de IA para la estructura inicial y el diseño.</p>
+    </div>
+  </footer>
+
+  <script>
+// Menú desplegable en pantallas pequeñas
+const menuBoton = document.getElementById("menuBoton");
+const menu = document.getElementById("menu");
+
+menuBoton.addEventListener("click", function () {
+  const abierto = menu.classList.toggle("abierto");
+  menuBoton.setAttribute("aria-expanded", abierto);
+});
+
+// Cierra el menú al elegir una opción
+menu.querySelectorAll("a").forEach(function (enlace) {
+  enlace.addEventListener("click", function () {
+    menu.classList.remove("abierto");
+    menuBoton.setAttribute("aria-expanded", "false");
+  });
+});
+
+// Botón "Mostrar un dato"
+const datos = [
+  "La Agenda 2030 tiene 17 Objetivos de Desarrollo Sostenible.",
+  "El Acuerdo de París propone limitar el calentamiento a 1.5 °C.",
+  "Los bosques absorben dióxido de carbono de la atmósfera.",
+  "El metano retiene mucho más calor que el CO₂, aunque dura menos tiempo en el aire."
+];
+let posicion = 0;
+document.getElementById("datoBoton").addEventListener("click", function () {
+  document.getElementById("datoTexto").textContent = datos[posicion];
+  posicion = (posicion + 1) % datos.length;
+});
+
+// Botones "Guardar como mi acción"
+document.querySelectorAll(".guardar").forEach(function (boton) {
+  boton.addEventListener("click", function () {
+    const guardado = boton.getAttribute("aria-pressed") === "true";
+    boton.setAttribute("aria-pressed", String(!guardado));
+    boton.textContent = guardado ? "☆ Guardar como mi acción" : "★ Guardada";
+  });
+});
+
+// Formulario "Haz tu compromiso" (vista previa: no envía datos)
+const formCompromiso = document.getElementById("formCompromiso");
+const gracias = document.getElementById("gracias");
+formCompromiso.addEventListener("submit", function (e) {
+  e.preventDefault();
+  const nombre = document.getElementById("nombre");
+  if (!nombre.value.trim()) {
+    nombre.focus();
+    nombre.placeholder = "Escribe tu nombre para continuar";
+    return;
+  }
+  document.getElementById("graciasTitulo").textContent = "¡Gracias, " + nombre.value.trim() + "!";
+  document.getElementById("graciasTexto").textContent = "Tu compromiso: " + document.getElementById("compromiso").value.toLowerCase() + ". (Vista previa: no se envió ningún dato.)";
+  formCompromiso.style.display = "none";
+  gracias.classList.add("visible");
+  gracias.focus();
+});
+document.getElementById("otraVez").addEventListener("click", function () {
+  formCompromiso.reset();
+  formCompromiso.style.display = "grid";
+  gracias.classList.remove("visible");
+  document.getElementById("nombre").focus();
+});
+  </script>
+</body>
+</html>
